@@ -1,0 +1,13 @@
+Variable,Description,Category
+WBC,White Blood Cell Count – Indicates infection or immune response,Blood Test
+RBC,Red Blood Cell Count – Indicates oxygen-carrying capacity of the blood,Blood Test
+HGB,Hemoglobin – Protein in red blood cells that carries oxygen,Blood Test
+PLT,Platelets – Helps blood to clot,Blood Test
+CRP,C-Reactive Protein – Marker for inflammation,Blood Test
+LDH,Lactate Dehydrogenase – Indicates tissue damage or disease,Blood Test
+UPRO,Urine Protein – Presence may indicate kidney disease,Urine Test
+URBC,Urine Red Blood Cells – Indicates bleeding in urinary tract,Urine Test
+UWBC,Urine White Blood Cells – Indicates infection in the urinary tract,Urine Test
+UpH,Urine pH – Indicates acidity/alkalinity of urine,Urine Test
+UGLU,"Urine Glucose – Indicates presence of glucose, may signal diabetes",Urine Test
+SG,Specific Gravity – Measures urine concentration,Urine Test
